@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class ParticlesController : MonoBehaviour
 {
+    public int a;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
