@@ -6,11 +6,12 @@ public class ParticleScript : MonoBehaviour
 
     
     [Header("Parameters")]
-    [SerializeField] float velocidadInicial;
-    [SerializeField] float anguloInicial;
-    [SerializeField] int tiempoVida;
-    [SerializeField] int tiempoActiva;
-    [SerializeField] float gravedad;
+    [SerializeField] public float velocidadInicial;
+    [SerializeField] public float anguloInicial;
+    [SerializeField] public float tiempoVida;
+    [SerializeField] public float tiempoActiva;
+    [SerializeField] public float gravedad;
+    [SerializeField] public Vector3 posicionInicial;
 
 
 
